@@ -1,6 +1,6 @@
 import React from 'react';
-import { useAppContext } from '@/contexts/AppContext';
-import { useIsMobile } from '@/hooks/use-mobile';
+import { useAppContext } from '@/AppContext';
+import { useIsMobile } from '@/use-mobile';
 import Navigation from './Navigation';
 import HeroSection from './HeroSection';
 import UploadSection from './UploadSection';
